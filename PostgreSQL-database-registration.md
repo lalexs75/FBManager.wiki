@@ -6,4 +6,5 @@ To open the dialog, use left mouse click in object inspector, than select **Regi
 # Connection propertys 
 [[images/pg_register_1.png]]
 **Server name** - Contains the host name or address of the DBMS host
+
 **Port** - Enter PostgreSQL port to connect through
