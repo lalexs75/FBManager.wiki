@@ -23,3 +23,11 @@ To open the dialog, use left mouse click in object inspector, than select **Regi
 
 # Log files
 [[images/pg_register_2.png]]
+# Show objects
+[[images/pg_register_3.png]]
+# Misk
+[[images/pg_register_4.png]]
+# Connection via SSH
+[[images/pg_register_5.png]]
+# Description
+[[images/pg_register_6.png]]
