@@ -20,3 +20,6 @@ To open the dialog, use left mouse click in object inspector, than select **Regi
 **Connection string** -
 
 **Database alias** -
+
+# Log files
+[[images/pg_register_2.png]]
