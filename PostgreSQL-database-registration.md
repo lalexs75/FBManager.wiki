@@ -8,3 +8,15 @@ To open the dialog, use left mouse click in object inspector, than select **Regi
 **Server name** - Contains the host name or address of the DBMS host
 
 **Port** - Enter PostgreSQL port to connect through
+
+**Server version** - 
+
+**User name** - 
+
+**Password** - 
+
+**Database name** - 
+
+**Connection string** -
+
+**Database alias** -
