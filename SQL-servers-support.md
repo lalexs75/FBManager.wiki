@@ -1,7 +1,8 @@
-|SQL server|Connect|Show structure|SQL query|SQL script|Create table|
-|---|---|--------------|---------|----------|------------|
-|PostgreSQL|Yes|Yes|Yes|Yes|Yes|
-|MySQL|Yes|Yes|Yes|No|Yes|
-|FireBird|Yes|Yes|Yes|Not tested|Yes|
-|SQLite|Yes|Yes|Yes|Yes|Yes|
-|DBF files|Yes|Yes|Not|Not|Not|
+|SQL server|Connect|Show structure|SQL query|SQL script|Create table|Create view|Create view|Create proc/func|Manage users|
+|----------|-------|--------------|---------|----------|------------|-----------|-----------|----------------|------------|
+|PostgreSQL|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
+|MySQL|Yes|Yes|Yes|No|Yes|No|No|No|No|
+|FireBird|Yes|Yes|Yes|Not tested|Yes|Yes|Yes|Yes|Yes|
+|MS SQL|No|No|No|No|No|No|No|No|No|
+|SQLite|Yes|Yes|Yes|Yes|Yes|No|No|No|No|
+|DBF files|Yes|Yes|Not|Not|Not|No|No|No|No|
