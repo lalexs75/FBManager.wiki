@@ -1,4 +1,4 @@
-|SQL server|Connect|Show structure|SQL query|SQL script|Tables editor|Create view|Create view|Create proc/func|Manage users|
+|SQL server|Connect|Show structure|SQL query|SQL script|[Tables editor]|Create view|Create view|Create proc/func|Manage users|
 |----------|-------|--------------|---------|----------|------------|-----------|-----------|----------------|------------|
 |PostgreSQL|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
 |MySQL|Yes|Yes|Yes|No|Yes|No|No|No|No|
